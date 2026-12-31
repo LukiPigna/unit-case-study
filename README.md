@@ -34,6 +34,8 @@ config:
     primaryBorderColor: "#b3301c"
     primaryTextColor: "#1b1816"
     lineColor: "#d4553f"
+    useGradient: false
+    dropShadow: "none"
 ---
 flowchart TB
     T["Template<br>by trade"] --> L["Lists, views and<br>automations"]
