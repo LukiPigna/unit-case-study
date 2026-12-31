@@ -26,11 +26,19 @@ Manuel Corcos and I founded Unit in December 2025. There are two of us, and betw
 ## How the pieces fit
 
 ```mermaid
-flowchart LR
+---
+config:
+  theme: base
+  themeVariables:
+    primaryColor: "#f3f4f0"
+    primaryBorderColor: "#b3301c"
+    primaryTextColor: "#1b1816"
+    lineColor: "#d4553f"
+---
+flowchart TB
     T["Template<br>by trade"] --> L["Lists, views and<br>automations"]
     L --> R["Record"]
     F["Public form<br>link or QR code"] --> R
-    R --> V["Board, table,<br>record and home"]
     R --> I["ARCA invoice<br>type A, B or C"]
 ```
 
